@@ -1,0 +1,26 @@
+# 점핑물고기 허브 — 검색·AI 검색 크롤러 모두 허용 (인용 출처가 되는 것이 목적)
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://lsw0070-bit.github.io/sitemap.xml
